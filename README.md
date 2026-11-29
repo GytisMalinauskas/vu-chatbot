@@ -1,5 +1,10 @@
 # vu-chatbot
 
+## Contributions
+
+- ** Gytis Malinauskas (50 %)** – project planning, site structure analysis, web scraping (`1_scrape.ipynb`), Markdown chunking and freshness update (`2_chunk.ipynb`), README documentation, evaluation (`5_evaluate.ipynb`).
+- ** Algirdar Leonardas Poškus (50 %)** – project planning, site structure analysis, *(to be filled in)*, evaluation (`5_evaluate.ipynb`).
+
 ## Goal
 
 Build a RAG chatbot that answers questions about Vilnius University Faculty of Mathematics and Informatics ([VU MIF](https://mif.vu.lt/lt3/)) with source links.
@@ -55,7 +60,10 @@ Fields in `chunks.json`:
 - **Nested page example:** `https://mif.vu.lt/lt3/stojantiesiems/bakalauro-studijos/bioinformatika`
 - **In-page anchor example:** `https://mif.vu.lt/lt3/apie-fakulteta/istorija#istorija` (`#...` jumps to a heading inside the same page, not a separate page)
 - **External schedule link (keep URL + section name only, do not crawl):** `Užsiėmimų tvarkaraščiai` → `https://tvarkarasciai.vu.lt/mif/` (separate subdomain with dynamic timetable / bot protection)
-- **Note:** Tab roots themselves (e.g. `https://mif.vu.lt/lt3/apie-fakulteta`) return `404` and are not pages — crawling starts from the main page menu.
+
+> [!IMPORTANT]
+> Tab roots (e.g. `https://mif.vu.lt/lt3/apie-fakulteta`) return `404` and are not pages — crawling starts from the main page menu.
+
 
 
 
