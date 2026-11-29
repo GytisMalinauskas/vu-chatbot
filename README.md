@@ -2,8 +2,8 @@
 
 ## Contributions
 
-- ** Gytis Malinauskas (50 %)** – project planning, site structure analysis, web scraping (`1_scrape.ipynb`), Markdown chunking and freshness update (`2_chunk.ipynb`), README documentation, evaluation (`5_evaluate.ipynb`).
-- ** Algirdar Leonardas Poškus (50 %)** – project planning, site structure analysis, *(to be filled in)*, evaluation (`5_evaluate.ipynb`).
+- **Gytis Malinauskas (50 %)** – project planning, site structure analysis, web scraping (`1_scrape.ipynb`), Markdown chunking and freshness update (`2_chunk.ipynb`), README documentation, evaluation (`5_evaluate.ipynb`).
+- **Algirdar Leonardas Poškus (50 %)** – project planning, site structure analysis, *(to be filled in)*, evaluation (`5_evaluate.ipynb`).
 
 ## Goal
 
