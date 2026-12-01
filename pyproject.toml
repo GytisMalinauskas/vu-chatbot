@@ -5,6 +5,9 @@ description = "Add your description here"
 requires-python = ">=3.13"
 dependencies = [
     "beautifulsoup4>=4.15.0",
+    "numpy>=2.5.5",
+    "openai>=3.61.0",
+    "python-dotenv>=1.2.4",
     "requests>=2.34.2",
     "trafilatura>=2.4.0",
 ]

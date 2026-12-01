@@ -42,7 +42,7 @@ vu-chatbot/
 
 - **Scope:** Lithuanian pages under `/lt3/apie-fakulteta/`, `/lt3/stojantiesiems/`, `/lt3/studijos/`, `/lt3/paslaugos/`.
 - **Files (PDF, DOCX, JPG):** Not parsed; their URLs are kept as links in the text.
-- **Excluded:** Empty pages, calendars, search pages, login pages.
+- **Excluded:** Empty pages, calendars, search pages, login pages, timetables (`tvarkarasciai.vu.lt`).
 - **Freshness:** Tracked via SHA-256 `hash` of clean page content and `scrape_date`.
 
 Fields in `chunks.json`:
@@ -59,7 +59,6 @@ Fields in `chunks.json`:
 - **Page example:** `https://mif.vu.lt/lt3/apie-fakulteta/istorija`
 - **Nested page example:** `https://mif.vu.lt/lt3/stojantiesiems/bakalauro-studijos/bioinformatika`
 - **In-page anchor example:** `https://mif.vu.lt/lt3/apie-fakulteta/istorija#istorija` (`#...` jumps to a heading inside the same page, not a separate page)
-- **External schedule link (keep URL + section name only, do not crawl):** `Užsiėmimų tvarkaraščiai` → `https://tvarkarasciai.vu.lt/mif/` (separate subdomain with dynamic timetable / bot protection)
 
 > [!IMPORTANT]
 > Tab roots (e.g. `https://mif.vu.lt/lt3/apie-fakulteta`) return `404` and are not pages — crawling starts from the main page menu.
