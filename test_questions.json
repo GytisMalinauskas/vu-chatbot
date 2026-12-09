@@ -1,0 +1,492 @@
+[
+ {
+  "question": "Kas nutinka, jei surinkau daugiau nei 20 kreditų skolų?",
+  "evidence": "šalinamas iš universiteto dėl nepažangumo",
+  "answer": "Studentas, turintis daugiau nei 20 kreditų skolų, negali tęsti studijų ir yra šalinamas iš universiteto dėl nepažangumo."
+ },
+ {
+  "question": "Ar stažuotė CERN gali būti įskaityta kaip praktika?",
+  "evidence": "stažuotė CERN gali būti įskaityta kaip VU praktika",
+  "answer": "Taip, ketvirto kurso studentams stažuotė CERN gali būti įskaityta kaip VU praktika. Reikės parašyti ataskaitą ir ją apginti."
+ },
+ {
+  "question": "Kaip pakeisti dalykų planą Erasmus studijų sutartyje jau išvykus?",
+  "evidence": "Pakeitimus suderinti su savo studijų programos komiteto pirmininku",
+  "answer": "Suderinkite pakeitimus su studijų programos komiteto pirmininku ir užpildykite sutarties dalį „During the mobility“. Pasirašytą dokumentą pateikite priimančios institucijos koordinatoriui, o jam pasirašius atsiųskite vientisą skanuotą PDF failą el. paštu."
+ },
+ {
+  "question": "Kas yra gretutinės studijos?",
+  "evidence": "pirmosios pakopos studijų programos dalis",
+  "answer": "Gretutinės studijos – pirmosios pakopos studijų programos dalis, kurią sudaro kitos studijų krypties dalykai. Greta pagrindinės programos studijuojama 60 kreditų apimties gretutinė programa."
+ },
+ {
+  "question": "Kiek kreditų turi matematikos mokymo ir edukometrijos programa?",
+  "evidence": "**Studijų programos kreditai** | 240",
+  "answer": "Programa turi 240 kreditų."
+ },
+ {
+  "question": "Kokios karjeros galimybės baigus informatikos bakalaurą?",
+  "evidence": "IT konsultantai / analitikai / programinės įrangos kūrėjai",
+  "answer": "Absolventai gali dirbti IT konsultantais, analitikais, programinės įrangos kūrėjais, technologijų specialistais ar tyrėjais. Įgiję pedagogo kvalifikaciją, jie gali dirbti mokytojais."
+ },
+ {
+  "question": "Kas yra duomenų mokslo studijų programos komiteto pirmininkė?",
+  "evidence": "Doc. dr. Rūta Levulienė – komiteto pirmininkė;",
+  "answer": "Duomenų mokslo studijų programos komiteto pirmininkė yra doc. dr. Rūta Levulienė."
+ },
+ {
+  "question": "Kada galiu užsiregistruoti į gretutines studijas?",
+  "evidence": "nuo balandžio 1 d. iki balandžio 30 d.",
+  "answer": "Į rudens semestre prasidedančias gretutines studijas registracija vyksta nuo balandžio 1 d. iki balandžio 30 d., o į pavasario semestre prasidedančias – nuo lapkričio 1 d. iki lapkričio 30 d."
+ },
+ {
+  "question": "Ar galiu naudoti ChatGPT rašant kursinį darbą?",
+  "evidence": "Ką turėčiau žinoti apie studijų kokybę?",
+  "answer": "Pateiktame puslapio tekste nenurodyta, ar rašant kursinį darbą galima naudoti „ChatGPT“."
+ },
+ {
+  "question": "Kas yra individualus studijų planas?",
+  "evidence": "jų atsiskaitymo individualus išdėstymas semestro (-ų) metu",
+  "answer": "Individualus studijų planas – studento prašymu ir studijų programos komiteto sutikimu nustatomas individualus studijų dalykų ir jų atsiskaitymo išdėstymas semestro metu. Į planą taip pat gali būti įtraukti nauji dalykai, pakeičiantys studijų programoje numatytus dalykus."
+ },
+ {
+  "question": "Kokias stipendijas gali gauti MIF studentai?",
+  "evidence": "Vilniaus universiteto Rektoriaus Jono Kubiliaus vardinė stipendija",
+  "answer": "MIF studentai gali gauti skatinamąją stipendiją ir Rektoriaus Jono Kubiliaus vardinę stipendiją."
+ },
+ {
+  "question": "Kiek kainuoja auditorijos nuoma Naugarduko gatvėje?",
+  "evidence": "iki 30 | 50 | 38 | 25 | 15",
+  "answer": "Naugarduko g. 24 auditorijų nuoma ne VU bendruomenės nariams kainuoja 50–70 Eur/val. iki 3 val. ir 38–53 Eur/val. ilgiau nei 3 val. VU bendruomenės nariams nekomerciniais tikslais – atitinkamai 25–35 ir 15–21 Eur/val.; kainos nurodytos be PVM."
+ },
+ {
+  "question": "Kaip stoti į doktorantūrą?",
+  "evidence": "Pokalbio įvertinimas (PĮ), iki 10 balų",
+  "answer": "Stojant į informatikos ar informatikos inžinerijos doktorantūrą vertinamas diplomo priedėlio pažymių svertinis vidurkis ir pokalbis. Doktorantūros studijas reglamentuojami dokumentai pateikiami VU tinklalapyje."
+ },
+ {
+  "question": "Kokie dalykai dėstomi bioinformatikos bakalauro pirmame semestre?",
+  "evidence": "Programavimo ir IT pagrindai",
+  "answer": "Pirmame semestre dėstoma bendroji biologija, bendroji chemija, diskrečiosios struktūros, matematinė analizė I/II d., programavimo ir IT pagrindai, tiesinė algebra ir geometrija."
+ },
+ {
+  "question": "Kiek metų trunka programų sistemų bakalauro studijos?",
+  "evidence": "**Trukmė** | 4 metai",
+  "answer": "Programų sistemų bakalauro studijos trunka 4 metus."
+ },
+ {
+  "question": "Kaip MIF padeda studentams su negalia?",
+  "evidence": "organizuojami studijų proceso pritaikymo pagal specialiuosius poreikius darbai",
+  "answer": "MIF studentams su negalia pritaiko studijų procesą ir suteikia kompensacinės technikos priemones. Studentai taip pat gali gauti finansinę pagalbą ir konsultacijas."
+ },
+ {
+  "question": "Kaip užregistruoti baigiamojo darbo temą?",
+  "evidence": "užpildant šią trumpą [BD temos registracijos formą]",
+  "answer": "Baigiamojo darbo temą užregistruokite užpildydami BD temos registracijos formą."
+ },
+ {
+  "question": "Ar galiu pradėti praktiką anksčiau ar vėliau?",
+  "evidence": "tik išskirtiniais atvejais dėl svarių priežasčių",
+  "answer": "Kai kuriose studijų programose praktikos laikotarpį galima keisti tik išskirtiniais atvejais dėl svarių priežasčių, leidus SPK pirmininkui ir akademinių reikalų prodekanui. Praktiką atliekant ne numatytu laikotarpiu studijų metu, galima dirbti ne daugiau kaip 20 valandų per savaitę."
+ },
+ {
+  "question": "Kokios yra magistrantūros papildomo priėmimo datos?",
+  "evidence": "studijų papildomo etapo terminai",
+  "answer": "Papildomo priėmimo datos pateiktame tekste nenurodytos. Jos pateikiamos nuorodoje į 2026 m. papildomo etapo terminus."
+ },
+ {
+  "question": "Kokius dalykus galiu perlaikyti eksternu informacinėse technologijose?",
+  "evidence": "ar galima dalyką laikyti eksternu",
+  "answer": "Pateiktame tekste informacinių technologijų dalykai neišvardyti. Reikia pasitikrinti lentelėje, ar pasirinktą dalyką galima laikyti eksternu."
+ },
+ {
+  "question": "Kur galiu gauti psichologinę pagalbą?",
+  "evidence": "Kiekvienam studentui yra skiriamos 4 nemokamos konsultacijos per metus.",
+  "answer": "Registracijai į psichologinę konsultaciją užpildykite puslapyje pateiktą formą. Esant savižudybės rizikai, dėl skubios pagalbos skambinkite +37069934818 arba +37065899392."
+ },
+ {
+  "question": "Kokios IT paslaugos prieinamos studentams?",
+  "evidence": "studentai gali registruotis praktikai bei pildyti praktikų sutartis",
+  "answer": "Studentams prieinama Praktika IS, paskaitų tvarkaraščių ir pogrupių informacija, kompiuterinių auditorijų programinė įranga bei Microsoft Azure Dev Tools for Teaching. Studijoms taip pat galima užsakyti superkompiuterio paslaugas."
+ },
+ {
+  "question": "Kada įkurtas fakultetas?",
+  "evidence": "1965 m.**\n\nFizikos ir matematikos fakultetas buvo padalytas",
+  "answer": "Fakultetas įkurtas 1965 m., padalijus Fizikos ir matematikos fakultetą į du atskirus fakultetus."
+ },
+ {
+  "question": "Susirgau per patį egzaminą, ką dabar daryti?",
+  "evidence": "per 3 darbo dienas po atsiskaitymo datos",
+  "answer": "Per 3 darbo dienas informuokite MIF Studijų skyrių ir dėstytoją apie ligą. eStudento paskyroje pateikite prašymą atidėti egzaminą ir pridėkite įrodymą."
+ },
+ {
+  "question": "Man netinka grupė, kaip galiu persikelti į kitą?",
+  "evidence": "į kurią grupę norite būti perkeltas",
+  "answer": "Iki naujo semestro pradžios VU IS ePrašymuose pateikite prašymą dėl grupės keitimo. Nurodykite norimą grupę ir svarbią perkėlimo priežastį."
+ },
+ {
+  "question": "Parašiau programą per paskaitų projektą, ar ji mano nuosavybė?",
+  "evidence": "visam laikui pereina VU",
+  "answer": "Jei programa sukurta naudojantis VU patirtimi, parama ar turtu, turtinės teisės visam laikui pereina VU, nebent sutartyje nustatyta kitaip. Autorystės teisė lieka jums."
+ },
+ {
+  "question": "Noriu savo renginiui pasiimti auditoriją, kaip tai padaryti ir kiek iš anksto?",
+  "evidence": "likus ne mažiau kaip 5 d.d.",
+  "answer": "Patikrinkite auditorijos užimtumą tvarkaraščių sistemoje ir per eStudentas pateikite laisvos formos prašymą ne mažiau kaip prieš 5 darbo dienas. Prašyme nurodykite renginio paskirtį, auditoriją, adresą, datą ir laiką, įvardykite save atsakingu asmeniu ir patvirtinkite atsakomybę už tvarką bei galimą žalą."
+ },
+ {
+  "question": "Mano studento pažymėjimas vakare nebeatrakina durų, ką daryti?",
+  "evidence": "kreiptis į MIF studijų skyrių el. paštu",
+  "answer": "Kreipkitės į MIF studijų skyrių el. paštu ir suderinkite laiką bei vietą atvykti su LSP kortelės kodui nuskaityti. Išsprendus problemą, būsite informuotas VU suteiktu el. paštu."
+ },
+ {
+  "question": "Kiek mokėti, jei dalyką laikau eksternu?",
+  "evidence": "mokama tik  25 proc. sumos.",
+  "answer": "Laikant dalyką eksternu, mokama tik 25 proc. sumos."
+ },
+ {
+  "question": "Kada galiu pataisyti neišlaikytą egzaminą?",
+  "evidence": "per pirmąsias dvi naujo semestro savaites",
+  "answer": "Neišlaikytą egzaminą galite vieną kartą perlaikyti per pirmąsias dvi naujo semestro savaites."
+ },
+ {
+  "question": "Kaip skaičiuojama kaina už pakartotą dalyką?",
+  "evidence": "Metinė studijų kaina dalinama iš 60 kreditų",
+  "answer": "Metinė studijų kaina dalijama iš 60 ir dauginama iš kartojamo dalyko kreditų skaičiaus. Kartojant dalyką eksternu, mokama 25 proc. sumos."
+ },
+ {
+  "question": "Ar galima pasiskaičiuoti anksčiau studijuotus dalykus kitoje aukštojoje?",
+  "evidence": "yra galimybė įskaityti ten studijuotus dalykus",
+  "answer": "Taip, galima, jei įskaitymui pritaria SPK. Prie prašymo reikia pridėti ankstesnės aukštosios mokyklos išduotą studijų rezultatų pažymą ir norimų įskaityti dalykų aprašus."
+ },
+ {
+  "question": "Kaip man ateina skatinamoji stipendija?",
+  "evidence": "vienu pavedimu į studento sąskaitą",
+  "answer": "Skatinamoji stipendija išmokama vienu pavedimu į jūsų eStudentas paskyroje užregistruotą sąskaitą."
+ },
+ {
+  "question": "Kur rasti egzaminų sesijos grafiką mano grupei?",
+  "evidence": "pasirinkite savo studijų programą, kursą, grupę",
+  "answer": "MIF tvarkaraštyje pasirinkite „Atsiskaitymai“ ir nustatykite savo studijų programos, kurso bei grupės filtrus. Egzaminų tvarkaraštis atsivers viename lape."
+ },
+ {
+  "question": "Per kiek laiko man patvirtins individualų studijų planą?",
+  "evidence": "trukti nuo 1 iki 4 savaičių",
+  "answer": "Individualaus studijų plano tvirtinimo procesas gali trukti nuo 1 iki 4 savaičių. Prašymą reikėtų pateikti kuo anksčiau."
+ },
+ {
+  "question": "Ką reikia pateikti, kad gaučiau Magna Cum Laude diplomą?",
+  "evidence": "Kandidatai, siekdami pretenduoti Magna Cum Laude diplomui gauti",
+  "answer": "Reikia pateikti užpildytą kandidato formą, mokslinės veiklos įrodymą ir studento mokslinio vadovo pasirašytą rekomendaciją. Joje pagrindžiama mokslinės konferencijos vertė ir svarba mokslo sričiai; publikacijos atveju pagrindimo nereikia."
+ },
+ {
+  "question": "Kokiomis datomis vyksta bioinformatikos studentų pavasario praktika?",
+  "evidence": "vyksta nuo 2026-02-04 iki 2026-04-21.",
+  "answer": "Pavasario praktika vyksta nuo 2026-02-04 iki 2026-04-21."
+ },
+ {
+  "question": "Kaip pranešti apie savo magistro baigiamojo darbo temą informatikoje?",
+  "evidence": "apie temos pasirinkimą turite pranešti studijų administratorei",
+  "answer": "Suderinę temą su būsimu vadovu, praneškite studijų administratorei el. paštu, įtraukdami vadovą į laiško kopiją (CC). Laiško pavadinimas – „MTD temos registracija“; jame nurodykite dėstytojo vardą ir pavardę, temą lietuvių ir anglų kalbomis, savo studijų programą ir kursą."
+ },
+ {
+  "question": "Kiek kreditų reikia surinkti doktorantūros studijų metu?",
+  "evidence": "ne mažiau nei 33 kreditai",
+  "answer": "Doktorantūros studijų metu reikia surinkti ne mažiau nei 33 kreditus."
+ },
+ {
+  "question": "Kokios apimties yra gretutinė programa?",
+  "evidence": "60 kreditų apimties gretutinė studijų programa",
+  "answer": "Gretutinės studijų programos apimtis – 60 kreditų."
+ },
+ {
+  "question": "Kada pradedama ieškoti praktikos vietų įmonėse?",
+  "evidence": "likus 4 mėnesiams iki numatytos praktikos pradžios",
+  "answer": "Tipiniu atveju praktikos vietų pradedama ieškoti likus 4 mėnesiams iki numatytos praktikos pradžios ateinančiame semestre."
+ },
+ {
+  "question": "Kiek mėnesių galiu praleisti užsienyje su Erasmus+ studijomis?",
+  "evidence": "3–12 mėn. dalinėms studijoms į užsienio",
+  "answer": "Su Erasmus+ dalinėms studijoms į užsienį galite išvykti 3–12 mėnesių."
+ },
+ {
+  "question": "Kokio pažymių vidurkio reikia, kad išvykčiau su Erasmus?",
+  "evidence": "svertinis vidurkis ne mažesnis už 7",
+  "answer": "Paskutinių dviejų sesijų rezultatų svertinis vidurkis turi būti ne mažesnis nei 7. Išimties atveju antro kurso studentams reikia didesnio nei 9 vidurkio ir motyvacijos."
+ },
+ {
+  "question": "Kiek iš anksto reikia paduoti paraišką Erasmus praktikai?",
+  "evidence": "likus 2 mėn. iki praktikos pradžios",
+  "answer": "Paraišką reikia pateikti ne mažiau nei prieš 2 mėnesius iki praktikos pradžios."
+ },
+ {
+  "question": "Iki kada rudens semestrui reikia paduoti prašymą laikyti egzaminą eksternu?",
+  "evidence": "Laikyti egzaminą eksternu\\* | iki 09-30",
+  "answer": "Prašymą reikia pateikti iki rugsėjo 30 d."
+ },
+ {
+  "question": "Kokio dydžio Kubiliaus vardinė stipendija?",
+  "evidence": "ne mažiau kaip 500 Eur",
+  "answer": "Vienos stipendijos dydis – ne mažiau kaip 500 Eur."
+ },
+ {
+  "question": "Ar fakultetas turi savo vietą kodui versijuoti?",
+  "evidence": "Programinio kodo versijavimo paslauga Git",
+  "answer": "Taip, fakultetas teikia Git programinio kodo versijavimo paslaugą: https://git.mif.vu.lt/."
+ },
+ {
+  "question": "Kas tvarko auditorijų užsakymus ir paskaitų grafikus studijų skyriuje?",
+  "evidence": "**DAIVA KAUKĖNIENĖ** **Atsakinga už:** – auditorijų rezervacijas, – studijų tvarkaraščius.",
+  "answer": "Auditorijų rezervacijas ir studijų tvarkaraščius tvarko studijų administratorė Daiva Kaukėnienė."
+ },
+ {
+  "question": "Kokį svorį stojant turi matematikos egzaminas?",
+  "evidence": "Matematika | Egzaminas | 0,4",
+  "answer": "Matematikos egzamino koeficientas yra 0,4."
+ },
+ {
+  "question": "Koks turi būti VBE vidurkis, kad galėčiau dalyvauti konkurse?",
+  "evidence": "aritmetinis vidurkis turi būti nuo 50 balų",
+  "answer": "Trijų laikytų VBE įvertinimų aritmetinis vidurkis turi būti ne mažesnis kaip 50 balų."
+ },
+ {
+  "question": "Ar bioinformatikos bakalauras dėstomas lietuviškai?",
+  "evidence": "anglų kalba vykdoma Bioinformatikos programa",
+  "answer": "Ne, bioinformatikos programa dėstoma anglų kalba."
+ },
+ {
+  "question": "Į kokias pareigas galiu pretenduoti baigęs duomenų mokslą?",
+  "evidence": "Duomenų analitikai / dirbtinio intelekto sprendimų kūrėjai",
+  "answer": "Galite pretenduoti į duomenų analitiko, dirbtinio intelekto sprendimų kūrėjo, prognozavimo ir modeliavimo specialisto, duomenų inžinieriaus, didžiųjų duomenų analitikos eksperto ar sprendimų priėmimo sistemų kūrėjo pareigas."
+ },
+ {
+  "question": "Ar finansų ir draudimo matematikos absolventai dirba aktuarais?",
+  "evidence": "įsiliesite į aktuarų, kainodaros ir produktų vystymo komandas",
+  "answer": "Taip, absolventai gali dirbti aktuarais."
+ },
+ {
+  "question": "Ar galima IT bakalaurą baigti greičiau nei per ketverius metus?",
+  "evidence": "bakalauro diplomą įgyti per 3,5 metų",
+  "answer": "Taip, IT bakalauro diplomą galima įgyti per 3,5 metų."
+ },
+ {
+  "question": "Kas yra informacinių sistemų inžinerijos programos komiteto vadovė?",
+  "evidence": "dr. Jolita Bernatavičienė – pirmininkė",
+  "answer": "Programos komiteto vadovė yra dr. Jolita Bernatavičienė."
+ },
+ {
+  "question": "Ar baigęs informatiką galėčiau mokyti mokykloje?",
+  "evidence": "mokytojai (įgijus pedagogo kvalifikaciją)",
+  "answer": "Taip, papildomai įgiję pedagogo kvalifikaciją, absolventai gali dirbti mokytojais."
+ },
+ {
+  "question": "Kuo ši matematikos programa skiriasi nuo kitų Lietuvoje?",
+  "evidence": "vienintelė Lietuvoje, skirta grynajai ir taikomajai matematikai",
+  "answer": "Tai vienintelė programa Lietuvoje, skirta grynajai ir taikomajai matematikai. Pagrindinis dėmesys joje skiriamas matematikos mokslo žinioms."
+ },
+ {
+  "question": "Ar su verslo duomenų analitika galima gauti dviejų universitetų diplomą?",
+  "evidence": "galimybė gauti dvigubą diplomą",
+  "answer": "Taip, suteikiama galimybė gauti dvigubą diplomą."
+ },
+ {
+  "question": "Kuris fakultetas atsakingas už daugiakalbystės ir skaitmeninių technologijų studijas?",
+  "evidence": "Ją koordinuoja Filologijos fakultetas.",
+  "answer": "Už studijas atsakingas Filologijos fakultetas."
+ },
+ {
+  "question": "Į kiek magistrantūros programų vienu metu galima pateikti prašymą?",
+  "evidence": "iki 6 pageidavimų",
+  "answer": "Prašyme galima pateikti iki 6 pageidavimų."
+ },
+ {
+  "question": "Ar Lietuvoje yra antros pakopos bioinformatika?",
+  "evidence": "pirmoji ir vienintelė II pakopos bioinformatikos programa Lietuvoje",
+  "answer": "Taip. Nuo 2026 m. rugsėjo Vilniaus universitete vykdoma bioinformatikos magistrantūros programa."
+ },
+ {
+  "question": "Ar po informatikos magistrantūros galiu eiti į doktorantūrą?",
+  "evidence": "informatikos, informatikos inžinerijos ar gretimos krypties doktorantūroje",
+  "answer": "Taip, galite tęsti studijas informatikos, informatikos inžinerijos ar gretimos krypties doktorantūroje Lietuvoje ar užsienyje."
+ },
+ {
+  "question": "Kas pirmininkauja kompiuterinio modeliavimo magistrantūros komitetui?",
+  "evidence": "Doc. dr. Severinas Zubė – komiteto pirmininkas",
+  "answer": "Komitetui pirmininkauja doc. dr. Severinas Zubė."
+ },
+ {
+  "question": "Kokias matematikos sritis giliau išnagrinėsiu magistrantūroje?",
+  "evidence": "diferencialinės lygtys, skaičių teorija tikimybių teorija",
+  "answer": "Gilinsitės į diferencialines lygtis, skaičių ir tikimybių teoriją. Taip pat nagrinėsite mato teoriją, tikimybinius modelius ir įvairių lygčių sprendimo metodus."
+ },
+ {
+  "question": "Kuriuose miestuose vyks kibernetinio saugumo magistro semestrai?",
+  "evidence": "4 semestrą Minjo universitete (Portugalijoje)",
+  "answer": "Pirmi trys semestrai vyks Padujoje, Vilniuje ir Granadoje. Ketvirtasis – Minjo universitete Portugalijoje; miestas nenurodytas."
+ },
+ {
+  "question": "Ar aukštųjų technologijų verslo studentai važiuoja į CERN?",
+  "evidence": "unikalią galimybę apsilankyti CERN būstinėje Šveicarijoje",
+  "answer": "Taip, studentai turi galimybę apsilankyti CERN būstinėje Šveicarijoje."
+ },
+ {
+  "question": "Kuris fakultetas koordinuoja sistemų biologijos magistrą?",
+  "evidence": "Ją koordinuoja Medicinos fakultetas.",
+  "answer": "Medicinos fakultetas."
+ },
+ {
+  "question": "Kokias tyrimų temas galiu rinktis informatikos doktorantūroje?",
+  "evidence": "Informatikos krypties doktorantų mokslinių tyrimų tematikos",
+  "answer": "Galite rinktis kompiuterinį fizikinių, cheminių, biologinių ir socialinių sistemų modeliavimą; tinklų modelius ir algoritmus; didelės apimties duomenų tyrybą; daugiamačių duomenų vizualizavimą; optimizavimo algoritmus ir jų taikymus; dirbtinį intelektą ir mašininį mokymąsi. Taip pat galite rinktis algoritmų sudėtingumo teoriją, operacijų tyrimą, dirbtinius neuroninius tinklus ir gilųjį mokymąsi, kompiuterinių sistemų formalųjį modeliavimą, verifikavimą ir skaitmeninį įvertinimą arba informacines sistemas ir sprendimų priėmimo metodus."
+ },
+ {
+  "question": "Kiek dalykų iš privalomųjų bloko turi pasirinkti matematikos doktorantas?",
+  "evidence": "turi būti pasirenkami bent 2 dalykai",
+  "answer": "Bent 2 dalykus."
+ },
+ {
+  "question": "Kiek reikia mokėti už papildomąsias informatikos studijas?",
+  "evidence": "Studijų kaina: 2821 EUR.",
+  "answer": "Studijų kaina – 2821 EUR."
+ },
+ {
+  "question": "Kiek kainuoja kursas apie didžiuosius kalbos modelius programuotojams?",
+  "evidence": "Mokymų kaina – 500 Eur.",
+  "answer": "Kursas kainuoja 500 eurų."
+ },
+ {
+  "question": "Ar studentas su negalia gali būti atleistas nuo stojamojo mokesčio?",
+  "evidence": "gali būti atleidžiami nuo stojamosios studijų įmokos",
+  "answer": "Taip, stojant į Vilniaus universitetą galima būti atleistam nuo stojamosios studijų įmokos ir registracijos mokesčio. Reikia pateikti prašymą ir dokumentą, įrodantį 45% arba mažesnį darbingumo lygį."
+ },
+ {
+  "question": "Ar po matematikos mokymo bakalauro gaunu mokytojo kvalifikaciją?",
+  "evidence": "pedagogo profesinė kvalifikacija",
+  "answer": "Taip, gausite pedagogo profesinę kvalifikaciją."
+ },
+ {
+  "question": "Ar universiteto padaliniai gali nemokamai nuomotis auditorijas?",
+  "evidence": "po 10 nemokamų valandų per kalendorinius metus",
+  "answer": "Taip, universiteto padaliniams suteikiama po 10 nemokamų valandų per kalendorinius metus, jei patalpos nuomojamos nekomerciniais tikslais."
+ },
+ {
+  "question": "Kokiu dokumentu nustatyti trumpalaikės patalpų nuomos įkainiai?",
+  "evidence": "VU Kanclerio 2023 m. sausio 27 dienos įsakymu",
+  "answer": "Įkainiai nustatyti VU Kanclerio 2023 m. sausio 27 dienos įsakymu."
+ },
+ {
+  "question": "Kas fakultete padeda ieškoti informacijos bibliotekoje?",
+  "evidence": "fakultete konsultuoja **Eglė Eidėnaitė**",
+  "answer": "Fakultete konsultuoja Eglė Eidėnaitė."
+ },
+ {
+  "question": "Kaip neįgaliojo vežimėliu patekti į centrinę biblioteką?",
+  "evidence": "pasinaudojus mobiliu kopikliu laiptais su papildoma baterija",
+  "answer": "Į centrinę biblioteką galima patekti per VU centrinių rūmų įėjimą, pasinaudojus mobiliu kopikliu laiptais. Dėl kopiklio skambinkite +370 5 268 7007 arba +370 5 268 7147."
+ },
+ {
+  "question": "Kokių senų leidinių yra MIF skaitykloje?",
+  "evidence": "senųjų knygų ir periodinių leidinių kolekcija",
+  "answer": "MIF skaitykloje saugoma XIX a. pabaigos–XX a. pradžios senųjų knygų ir periodinių leidinių kolekcija."
+ },
+ {
+  "question": "Į ką žurnalistas gali kreiptis dėl komentaro apie blokų grandines?",
+  "evidence": "Ernestas Filatovas\nMoksliniai interesai: blokų grandinių technologijos",
+  "answer": "Į doc. dr. Ernestą Filatovą."
+ },
+ {
+  "question": "Kuris fakulteto mokslininkas išmano informatiką teisėje?",
+  "evidence": "Vytautas Čyras\nMoksliniai interesai: dirbtinis intelektas, informatika teisėje",
+  "answer": "Doc. dr. Vytautas Čyras."
+ },
+ {
+  "question": "Ar fakultetas gali pasiūlyti superkompiuterio skaičiavimus verslui?",
+  "evidence": "analogų Lietuvoje neturinčio superkompiuterio išteklius",
+  "answer": "Taip, fakultetas gali pasiūlyti superkompiuterio išteklius verslui."
+ },
+ {
+  "question": "Kur išmokti paleisti darbus superkompiuteryje su Slurm?",
+  "evidence": "Slurm komandos darbams paleisti/stabdyti ar progresui peržiūrėti.",
+  "answer": "IT APC mokymų 2 dalyje „Užduočių valdymas, naudotojų PĮ ir CPU skaičiavimai HPC infrastruktūroje“. Pristatymo įrašas: https://drive.mif.vu.lt/s/mDTbB3stWe9AKyS"
+ },
+ {
+  "question": "Ar yra mokymų apie vaizdo plokščių skaičiavimus HPC?",
+  "evidence": "GPU skaičiavimai HPC infrastruktūroje",
+  "answer": "Taip, trečioji pristatymų dalis skirta GPU skaičiavimams HPC infrastruktūroje."
+ },
+ {
+  "question": "Ką turi padaryti firma, norinti priimti MIF praktikantus?",
+  "evidence": "užregistruoti įmonę (įstaigą) praktikos sistemoje",
+  "answer": "Firma turi praktikos sistemoje užregistruoti įmonę ir praktikos vadovus, pateikti praktikos pasiūlymus bei patvirtinti atrinktus kandidatus. Taip pat reikia pasirašyti trišalę sutartį ir įvykdyti joje numatytus įsipareigojimus."
+ },
+ {
+  "question": "Kokia sutartis sudaroma dėl studento praktikos įmonėje?",
+  "evidence": "pasirašyti trišalę sutartį",
+  "answer": "Sudaroma trišalė sutartis."
+ },
+ {
+  "question": "Kiek studijų programų siūlo MIF?",
+  "evidence": "10 bakalauro bei 6 magistrantūros studijų programos",
+  "answer": "MIF siūlo 16 studijų programų: 10 bakalauro ir 6 magistrantūros."
+ },
+ {
+  "question": "Kiek MIF studentų mokosi be mokesčio, valstybės finansuojamose vietose?",
+  "evidence": "per 90 proc. visų studentų studijuoja",
+  "answer": "Per 90 proc. MIF studentų studijuoja valstybės finansuojamose vietose."
+ },
+ {
+  "question": "Kiek laisvos vietos reikia palikti aplink fakulteto logotipą?",
+  "evidence": "atitikti 1/3 logotipo aukščio",
+  "answer": "Minimalus laisvas plotas aplink logotipą turi atitikti 1/3 logotipo aukščio. Kur įmanoma, rekomenduojama palikti daugiau laisvos vietos."
+ },
+ {
+  "question": "Kas dekanate atsako už akademinius reikalus?",
+  "evidence": "**Akademinių reikalų prodekanas** **asist. dr. VYTAUTAS STEPAS**",
+  "answer": "Už akademinius reikalus atsako prodekanas asist. dr. Vytautas Stepas."
+ },
+ {
+  "question": "Kam rašyti dėl darbuotojų personalo klausimų fakultete?",
+  "evidence": "RAMUNĖ ŠALČIŪNĖ** **Atsakinga už** – personalo administravimo klausimus.",
+  "answer": "Rašykite personalo specialistei Ramunei Šalčiūnei."
+ },
+ {
+  "question": "Kas vadovauja Duomenų mokslo ir skaitmeninių technologijų institutui?",
+  "evidence": "Instituto direktorius – doc. dr. Gintautas Tamulevičius",
+  "answer": "Institutui vadovauja doc. dr. Gintautas Tamulevičius."
+ },
+ {
+  "question": "Kas yra kibernetinio saugumo laboratorijos vedėjas?",
+  "evidence": "Vedėjas – prof. dr. Linas Bukauskas",
+  "answer": "Kibernetinio saugumo laboratorijos vedėjas yra prof. dr. Linas Bukauskas."
+ },
+ {
+  "question": "Kokias debesų paslaugas fakultete tvarko skaičiavimo centras?",
+  "evidence": "debesų kompiuterijos technologijų projektavimą ir eksploataciją",
+  "answer": "Centras projektuoja ir eksploatuoja debesų kompiuterijos technologijas, užtikrinančias fakulteto veiklas."
+ },
+ {
+  "question": "Kur rasti fakulteto nuostatus?",
+  "evidence": "VU Matematikos ir informatikos fakulteto nuostatai",
+  "answer": "Fakulteto nuostatus rasite skiltyje „MIF veiklos dokumentai“: [VU Matematikos ir informatikos fakulteto nuostatai](/lt3/dokumentai/2026/2026.05.26/2/2026-04-22_mif_nuostatai.pdf)."
+ },
+ {
+  "question": "Kas pirmininkauja akademinės etikos komisijai?",
+  "evidence": "Andrius Grigutis (Matematikos institutas) – komisijos pirmininkas",
+  "answer": "Akademinės etikos komisijai pirmininkauja doc. dr. Andrius Grigutis."
+ },
+ {
+  "question": "Kaip galima paremti fakulteto ateities specialistų rengimą?",
+  "evidence": "skiriant paramą internetu",
+  "answer": "Skiriant paramą internetu."
+ },
+ {
+  "question": "Kam kreiptis, jei patyriau priekabiavimą fakultete?",
+  "evidence": "vyresn. m. darbuotoją Dr. Jolitą Bernatavičienę",
+  "answer": "Kreipkitės į Dr. Jolitą Bernatavičienę, tel. 370 61894515, el. paštu jolita.bernataviciene@mif.vu.lt. Taip pat galite kreiptis į tiesioginį ar padalinio vadovą arba „Pasitikėjimo liniją“."
+ },
+ {
+  "question": "Koks studijų skyriaus telefono numeris?",
+  "evidence": "Tel. +370 5 219 3055",
+  "answer": "Studijų skyriaus telefono numeris: +370 5 219 3055."
+ }
+]
